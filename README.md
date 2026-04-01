@@ -93,13 +93,13 @@ to-do-list/
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/your-username/to-do-list.git
+git clone https://github.com/mdudhe2007/TO-DO-LIST.git
 ```
 
 2. Navigate to the project folder:
 
 ```bash
-cd to-do-list
+cd TO-DO-LIST
 ```
 
 3. Open `index.html` in your browser
