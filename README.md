@@ -29,9 +29,9 @@ It allows users to:<br>
 
 ## 🛠️ Tech Stack
 
-* **HTML5** – Structure
-* **CSS3** – Styling & layout
-* **JavaScript (Vanilla)** – Functionality
+![](https://ziadoua.github.io/m3-Markdown-Badges/badges/HTML/html1.svg)
+![](https://ziadoua.github.io/m3-Markdown-Badges/badges/CSS/css2.svg)
+![](https://ziadoua.github.io/m3-Markdown-Badges/badges/Javascript/javascript3.svg)
 
 ---
 
@@ -55,7 +55,7 @@ to-do-list/
 
 ## 🎥 Demo
 
-![Demo](Snapshots/demo.gif)
+ <p align="center"> <img src="./Snapshots/demo.gif" width="750"> </p>
 
 ---
 
@@ -63,7 +63,7 @@ to-do-list/
 
 ### 🖥️ Main UI
 
-![Screenshot 1](Snapshots/1.png)
+![Screenshot 1](./Snapshots/1.png)
 
 ### ➕ Adding Tasks
 
@@ -156,7 +156,8 @@ If you like this project, consider giving it a ⭐ on GitHub!
 
 ## 👨‍💻 Author
 
-**Innovation Hub**
+<P ALIGN="CENTER"><IMG SRC="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3bm8wYnloN3E1N3FuczV5MTI2Mmp2MjNtN282eGJ0M2Zld3JpcnAyMiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/MBchOyOFof4tfmxrD8/giphy.gif" HEIGHT="160" WIDTH="160"></P>
+<p align="center"><B>DuduBoiii</B></p>
 
 ---
 
