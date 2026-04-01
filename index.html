@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>TO_DO_LIST</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@400;600&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            background-image: linear-gradient(120deg, #a1c4fd 0%, #c2e9fb 90%);
+        }
+
+        .container {
+          
+            margin: 120px 0px 0px 25px;
+            border: 1px solid black;
+            margin-top: 200px;
+            padding: 30px;
+            width: 250px;
+            border-radius: 10px;
+            background-color: rgba(208, 151, 151, 0.05);
+            box-shadow: 1.5px 1.5px 1.5px black;
+        }
+
+        input {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #ccc; 
+            border-radius: 8px;
+        }
+
+        button {
+            width: 100%; 
+            padding: 10px;
+            background: #3b82f6;
+            border: none;
+            border-radius: 8px;
+            color: white;
+            cursor: pointer;
+            font-weight: bold;
+            margin-top: 10px;
+            
+        }
+
+        button:hover {
+            background: #2563eb;
+            transform: scale(1.05);
+        }
+
+        #tasks {
+            width: 250px;
+            margin-left: 25px;
+            margin-top: 20px;
+        }
+
+        .task-box {
+            border: 1px solid black;
+            padding: 8px;
+            margin-top: 5px;
+            border-radius: 6px;
+            background: white;
+            text-align: left; 
+            font-family: 'Orbitron';
+        }
+        #clear{ 
+            padding: 10px;
+            background: #db1d1d;
+            border: none;
+            width: 80PX;
+            
+            border-radius: 8px;
+            color: white;
+            cursor: pointer;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+        #clear:hover {
+            background: #db1d1d;
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+
+<body>
+
+    <P ALIGN="RIGHT" STYLE="margin-right: 30PX;"> <button id="clear" onclick="clr(event)">CLEAR</button></P>&nbsp;
+<center>
+<div class="container">
+    <h2 style="font-family: 'Orbitron';">To-Do List</h2>
+    <form onsubmit="addtask(event)">
+        <input type="text" placeholder="Enter The Task..." id="task">
+        <button type="submit">Add Task</button>
+    </form>
+</div>
+
+<div id="tasks"></div></center>
+
+<script>
+let i = 1;
+
+function addtask(event) {
+    event.preventDefault();
+
+    let task = document.getElementById("task").value;
+
+    if (task.trim() === "") {
+        alert("Enter The Task !");
+        return;
+    }
+
+    document.getElementById("tasks").innerHTML += 
+        `<div class="task-box" style=" font-family: 'Orbitron';">${i}. ${task}</div>`;
+
+    document.getElementById("task").value = "";
+    i++;
+}
+function clr(event) {
+  event.preventDefault();
+  document.getElementById("tasks").innerHTML = "";
+}
+</script>
+
+</body>
+</html>
